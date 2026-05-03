@@ -5,9 +5,9 @@ import GlassCard from "../components/GlassCard";
 
 function Home() {
   return (
-    <div className="min-h-screen font-[PT_Sans]">
+    <div className="min-h-screen font-[PT_Sans] flex flex-col bg-[#1B2237]">
       <section
-        className="w-full flex flex-col items-center pt-8 pb-16 px-6 relative overflow-hidden"
+        className="w-full flex-grow flex flex-col items-center pt-5 pb-16 px-6 relative overflow-hidden"
         style={{
           background:
             "radial-gradient(130% 130% at 30% 10%, #1B2237 0%, #202D53 43%, #2A48A3 65%, #1B2237 100%)",

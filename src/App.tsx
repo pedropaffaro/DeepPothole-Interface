@@ -8,7 +8,7 @@ function App() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/complaint" element={<Complaint />} />
-
+      
       <Route path="*" element={<NotFound />} />
     </Routes>
   );
